@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Song Sword — drift test</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="game">
+    <div id="app"></div>
+
+    <div id="hud">
+      <div id="score">0</div>
+      <div id="combo"></div>
+      <div id="accuracy"></div>
+    </div>
+    <div id="message"></div>
+    <div id="toast"></div>
+    <aside id="panel"></aside>
+
+    <div id="overlay">
+      <h1>Song Sword</h1>
+      <p>Hold the phone like a sword hilt — top of the phone is the blade.</p>
+      <ol>
+        <li>Open the controller page on your phone (address below) and tap <b>Start sensors</b>.</li>
+        <li>Put the phone down for 3 s — it calibrates automatically.</li>
+        <li>Point it at the screen and press <b>Recenter</b>.</li>
+        <li>Cut the cubes in the arrow direction.</li>
+      </ol>
+      <p class="small">No phone? Press <kbd>M</kbd> for a mouse simulation with a fake gyro bias.</p>
+      <p><b>Click or press Space to start</b></p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

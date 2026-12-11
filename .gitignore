@@ -1,0 +1,16 @@
+# AI agent / Claude config and memory
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.agents/
+AGENTS.md
+memory/
+
+# ESP-IDF / CLion build output
+firmware/build/
+firmware/cmake-build-*/
+firmware/managed_components/
+firmware/sdkconfig.old
+.idea/
+firmware/CMakeUserPresets.json
+firmware/.cache/

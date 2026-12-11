@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <title>Song Sword — controller</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="controller">
+    <h1>Song Sword controller</h1>
+    <div class="status"><span id="c-link" class="dot"></span><span id="c-status">Connecting…</span></div>
+
+    <button id="c-start" class="big">Start sensors</button>
+
+    <section id="c-calib">
+      <div class="row"><span>Calibration</span><b id="c-calstate">–</b></div>
+      <div class="bar"><div id="c-calbar"></div></div>
+      <div class="small" id="c-calmsg">Put the phone down and keep it still for 3 seconds.</div>
+    </section>
+
+    <button id="c-recenter" class="big accent" disabled>Recenter<br /><small>point at the screen, then tap</small></button>
+    <button id="c-calibrate" disabled>Calibrate again</button>
+
+    <section id="c-marker-setup">
+      <div class="row"><span>Glow marker (webcam tracking)</span></div>
+      <div class="swatches">
+        <button class="swatch" data-hue="300" style="background: hsl(300 100% 50%)" aria-label="magenta"></button>
+        <button class="swatch" data-hue="180" style="background: hsl(180 100% 50%)" aria-label="cyan"></button>
+        <button class="swatch" data-hue="120" style="background: hsl(120 100% 50%)" aria-label="green"></button>
+      </div>
+      <button id="c-marker" disabled>Glow on</button>
+      <div class="small">Turn screen brightness up. Keep the screen facing the webcam. Tap the glow to recenter, ✕ to exit.</div>
+    </section>
+
+    <div id="c-glow" hidden><button id="c-glow-exit" aria-label="exit">✕</button></div>
+
+    <div class="small" id="c-raw"></div>
+
+    <script type="module" src="/src/controller.js"></script>
+  </body>
+</html>
